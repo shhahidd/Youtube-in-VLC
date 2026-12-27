@@ -5,7 +5,7 @@ Stream YouTube videos directly in **VLC Media Player** at maximum available reso
 ## How it works
 
 1. **`YoutubeInVlc.bat`** prompts for a YouTube URL and launches `ytvlc_proxy.js` with Node.js.
-2. **`ytvlc_proxy.js`** calls **`yt-dlp.exe`** (`-J`) to resolve direct `https` video and audio URLs along with YouTube's required HTTP headers.
+2. **`ytvlc_proxy.js`** calls **`yt-dlp.exe`** to resolve direct `https` video and audio URLs along with YouTube's required HTTP headers.
 3. It runs a lightweight local-only HTTP Range proxy (`127.0.0.1:<port>`) with 4 MB chunked fetching, automatic chunk retries, and `HTTP 403` URL auto-refresh.
 4. **VLC** plays `/video` and `/audio` from localhost with the real title, full timeline duration, and instant seeking.
 
