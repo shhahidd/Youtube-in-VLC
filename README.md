@@ -1,6 +1,6 @@
 # YouTube in VLC
 
-Stream YouTube videos directly in **VLC Media Player** at maximum available resolution (1080p / 4K / 8K) with full byte-range seeking, no temporary video files, and no `HTTP 403` errors.
+Stream YouTube videos directly in **VLC Media Player** at maximum available resolution. (1080p / 4K / 8K)
 
 ## How it works
 
@@ -14,12 +14,12 @@ Stream YouTube videos directly in **VLC Media Player** at maximum available reso
 - Windows
 - [VLC Media Player](https://www.videolan.org/)
 - [Node.js](https://nodejs.org/) (in `PATH`)
-- `yt-dlp.exe` (included in this folder, or in `C:\Program Files\VideoLAN\VLC\` / `PATH`)
+- `yt-dlp.exe` (included in this folder)
 
 ## Files
 
 - `YoutubeInVlc.bat` — Launcher script
-- `ytvlc_proxy.js` — Local chunked HTTP Range proxy (zero npm dependencies)
+- `ytvlc_proxy.js` — Local chunked HTTP Range proxy
 - `yt-dlp.exe` — Stream URL & metadata extractor
 
 ## Usage
